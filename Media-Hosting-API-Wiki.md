@@ -1,5 +1,3 @@
-# Media Hosting API Wiki
-
 Welcome to the official wiki for the Media Hosting API! This space is dedicated to providing essential information, documentation, and guidelines to help you make the most of the Media Hosting API in your projects.
 
 ## Table of Contents
